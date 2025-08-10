@@ -1,0 +1,16 @@
+name: BadWordFilter
+version: 1.0.0
+main: com.example.badwordfilter.BadWordFilterPlugin
+api-version: 1.21
+description: >-
+  Basit bir sohbet filtresi. Config.yml dosyasındaki yasaklı kelimeler yazıldığında
+  sohbet mesajını engeller ve oyuncuya bir uyarı gönderir.
+author: Arıbal
+commands:
+  badwordfilterreload:
+    description: Banned kelimeleri yeniden yükler
+    usage: /<command>
+permissions:
+  badwordfilter.reload:
+    description: Yasaklı kelime listesini yeniden yükleme izni
+    default: op

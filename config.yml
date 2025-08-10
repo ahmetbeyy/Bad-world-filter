@@ -1,0 +1,5 @@
+# Sunucu sahibi tarafından düzenlenebilir yasaklı kelimeler listesi.
+# Bu kelimelerden biri oyuncu tarafından yazıldığında mesaj silinir
+# ve oyuncuya uyarı gönderilir.
+banned-words:
+  - bad words
